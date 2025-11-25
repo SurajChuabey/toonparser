@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "toon-escape"                    
+version = "0.2.0"
+description = "Helper library to parse Toon files."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+authors = [{ name = "Suraj Chaubey", email = "surajchaubey96544@gmail.com" }]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[tool.hatch.metadata]
+long-description-content-type = "text/markdown"
+
+[project.scripts]
+toonparser = "ToonEscape.ToonParser:ToonParser"   
+
+[tool.hatch.build.targets.wheel]
+packages = ["ToonEscape"]
